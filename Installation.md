@@ -3,7 +3,7 @@
 folder can be in: 
 - `C:\Users\[USERNAME]\Twitch\Minecraft\Instances\Build The Earth modpack\mods on Windows)`
 - `C:\Users\[USERNAME]\Twitch\Minecraft\Instances\Build The Earth modpack\mods`
-- `C:\Users\[USERNAME]\%AppData%Appdata\Roaming\.buildtheearth\mods`
+- `C:\Users\[USERNAME]\%AppData%\Roaming\.buildtheearth\mods`
 
 2. Download the latest version of **BTE-Tools** [here](https://github.com/oganexon/BTE-tools/releases). Extract the craftscripts.zip archive and place the extracted folder into `/config/worldedit/`.
 
