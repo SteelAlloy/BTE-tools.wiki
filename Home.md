@@ -1,1 +1,9 @@
-Welcome to the BTE-tools wiki!
+# BTE-tools Wiki
+
+Awesome tools and scripts to enhance your experience on the Build The Earth project!
+- [Go to Build The Earth »] (https://buildtheearth.net/)
+
+# About The Project
+✨ The BTE generation is not perfect and some structures such as railway lines are missing. Doing it by hand is unthinkable given the curves and the number of measurements that would have to be taken. This set of tools will allow you to enjoy a better experience on BTE and build to your full potential.
+
+
