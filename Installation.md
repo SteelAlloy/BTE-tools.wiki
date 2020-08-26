@@ -8,8 +8,7 @@ Windows
 
 Mac  
 * `/Users/[USERNAME]/Library/Application\ Support/Build\ The\ Earth/mods/`
-
-Linux  
+* `/Users/[USERNAME]/Twitch/Minecraft/Instances/Build The Earth modpack/mods/`
 
 
 2. Download the latest version of **BTE-Tools** [here](https://github.com/oganexon/BTE-tools/releases). Extract the craftscripts.zip archive and place the extracted folder into `/config/worldedit/`.
