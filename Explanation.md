@@ -11,6 +11,7 @@
 `ignoreVegetation` option to ignore vegetation.
 
 `ignoredBlocks` option to:
+
 `allowedBlocks` option to:
 
 
