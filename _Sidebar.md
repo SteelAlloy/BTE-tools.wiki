@@ -26,7 +26,7 @@
 # Advanced Commands
  [/cs draw](cs_draw)
 
- [/cs osm] (cs_osm)
+ [/cs osm](cs_osm)
 
- [/cs osm] (cs_osm)
+ [/cs osm](cs_osm)
 
