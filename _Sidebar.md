@@ -10,21 +10,21 @@
 # Basic Commands	
  [/cs help](cs_help)
 
- [/cs list] (cs_list)
+ [/cs list](cs_list)
 
  [/cs tpll](cs_tpll)
 
- [/cs address] (cs_address)
+ [/cs address](cs_address)
 
  [/cs rails](cs_rails)
 
  [railsnear](cs_railsnear)
 
- [/cs hedges] (cs_hedges)
+ [/cs hedges](cs_hedges)
 
- /cs hedgesnear] (cs_hedgesnear)
+ /cs hedgesnear](cs_hedgesnear)
 
- [/cs gis_country] (/cs_gis_country)
+ [/cs gis_country](/cs_gis_country)
 
 # Advanced Commands
 
