@@ -5,7 +5,7 @@ mods folder should be in one of the following:
 - `C:\Users\[USERNAME]\%AppData%\Roaming\.buildtheearth\mods\`
 - `C:\Users\[USERNAME]\Twitch\Minecraft\Instances\Build The Earth modpack\mods\)`
 <p>**Mac:**</p>
-/Users/[USERNAME]/Library/Application\ Support/Build\ The\ Earth/mods/
+`/Users/[USERNAME]/Library/Application\ Support/Build\ The\ Earth/mods/`
 <p>**Linux:**</p>
 
 
