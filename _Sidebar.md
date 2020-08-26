@@ -1,7 +1,10 @@
 # BTE-tools
 ### [Home](Home)
+
  [Installation](Installation)
+
  [Examples](Examples)	
+
  [Features](Features)	
 
 # Basic Commands	
