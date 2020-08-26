@@ -5,6 +5,6 @@
 
  [Features](Features)	
 
-# [Commands]	
+# Commands	
  [/cs help](cs-help)
 
