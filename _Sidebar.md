@@ -29,8 +29,6 @@
 
  [/cs osm](cs_osm)
 
- [/cs osm](cs_osm)
-
  [/cs osmnear](cs_osmnear)
 # Options 
  [Examples](Examples)	
