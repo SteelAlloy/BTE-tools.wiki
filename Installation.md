@@ -2,7 +2,7 @@
 
 mods folder should be in one of the following
 Windows
-* `C:\Users\[USERNAME]\%AppData%\Roaming\.buildtheearth\mods\`</p>
+* `C:\Users\[USERNAME]\%AppData%\Roaming\.buildtheearth\mods\`</p> *
 * `C:\Users\[USERNAME]\Twitch\Minecraft\Instances\Build The Earth modpack\mods\)`
 Mac
 * `/Users/[USERNAME]/Library/Application\ Support/Build\ The\ Earth/mods/`
