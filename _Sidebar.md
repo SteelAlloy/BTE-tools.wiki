@@ -6,5 +6,5 @@
  [Features](Features)	
 
 # [Commands]	
- [cshelp](cshelp)
+ [cs help](cs help)
 
