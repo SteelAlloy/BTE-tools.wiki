@@ -1,4 +1,3 @@
-# Installation
 Download the Rhino Javacsript interpreter for Java, which you can get from [here](https://github.com/oganexon/BTE-tools#built-with). Open the zip file, go to /lib and move rhino-1.7.12.jar (or newer) to your mods Minecraft folder.
 
 folder can be in: 
