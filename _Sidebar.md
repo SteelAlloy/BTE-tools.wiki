@@ -22,7 +22,7 @@
 
  [/cs hedges](cs_hedges)
 
- /cs hedgesnear](cs_hedgesnear)
+ [/cs hedgesnear](cs_hedgesnear)
 
  [/cs gis_country](/cs_gis_country)
 
