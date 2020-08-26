@@ -1,5 +1,5 @@
 ## Options
-
+```
 `height` option to set wall height.
 `onGround` option to draw on the ground or not.
 `offset` option to set ground offset.
@@ -7,7 +7,7 @@
 `ignoreVegetation` option to ignore vegetation.
 `ignoredBlocks` option to:
 `allowedBlocks` option to:
-
+```
 
 ## Default allowed & ignored allowedBlocks
 
