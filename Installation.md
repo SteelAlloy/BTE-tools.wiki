@@ -1,8 +1,8 @@
 1. Download the Rhino Javacsript interpreter for Java, which you can get from [here](https://github.com/oganexon/BTE-tools#built-with). Open the zip file, go to /lib and move rhino-1.7.12.jar (or newer) to your mods Minecraft folder.
 
 mods folder should be in one of the following: 
-<p>**Windows:**</p>
-- `C:\Users\[USERNAME]\%AppData%\Roaming\.buildtheearth\mods\`
+<p>**Windows:**
+- `C:\Users\[USERNAME]\%AppData%\Roaming\.buildtheearth\mods\`</p>
 - `C:\Users\[USERNAME]\Twitch\Minecraft\Instances\Build The Earth modpack\mods\)`
 <p>**Mac:**</p>
 `/Users/[USERNAME]/Library/Application\ Support/Build\ The\ Earth/mods/`
