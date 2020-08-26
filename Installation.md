@@ -7,7 +7,7 @@ Windows
 * `C:\Users\[USERNAME]\Twitch\Minecraft\Instances\Build The Earth modpack\mods\)`
 
 Mac  
-* `/Users/[USERNAME]/Library/Application\ Support/Build\ The\ Earth/mods/`
+* `/Users/[USERNAME]/Library/Application Support Build The Earth/mods/`
 * `/Users/[USERNAME]/Twitch/Minecraft/Instances/Build The Earth modpack/mods/`
 
 
