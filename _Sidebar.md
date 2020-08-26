@@ -31,7 +31,9 @@
 
  [/cs osmnear](cs_osmnear)
 # Options 
- [Examples](Examples)	
+ [Explanation](Explanation)
+	
+ [Examples options](Examples_options)
 
- [Features](Features)	
+ [Features options](Features_options)	
 
