@@ -1,8 +1,6 @@
 # BTE-tools
 ### [Installation](Installation)
-### [Quick start](Quick-start)	 
  [Examples](Examples)	
-
  [Features](Features)	
 
 # Basic Commands	
