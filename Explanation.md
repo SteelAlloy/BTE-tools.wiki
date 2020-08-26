@@ -1,3 +1,14 @@
+## Options
+
+`height` option to set wall height.
+`onGround` option to draw on the ground or not.
+`offset` option to set ground offset.
+`ignoreBuildings` option to ignore existing buildings.
+`ignoreVegetation` option to ignore vegetation.
+`ignoredBlocks` option to:
+`allowedBlocks` option to:
+
+
 ## Default allowed & ignored allowedBlocks
 
 The blocks ignored by default are used to not draw a path on the vegetation.
