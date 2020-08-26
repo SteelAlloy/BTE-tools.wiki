@@ -1,2 +1,1 @@
-# Usage
-`/cs help` - Lists all available commands.
+`/cs help` - Get information about BTE-Tools its version and get list of all available commands.
