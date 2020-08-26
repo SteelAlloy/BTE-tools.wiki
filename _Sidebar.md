@@ -1,5 +1,5 @@
 # BTE-tools
- [Home](Home)
+### [Home](Home)
 ### [Installation](Installation)
  [Examples](Examples)	
  [Features](Features)	
