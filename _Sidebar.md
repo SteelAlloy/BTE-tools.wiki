@@ -2,6 +2,7 @@
 ### [Installation](Installation)
 ### [Quick start](Quick-start)	 
  [Examples](Examples)	
+
  [Features](Features)	
 
 # Basic Commands	
@@ -29,4 +30,10 @@
  [/cs osm](cs_osm)
 
  [/cs osm](cs_osm)
+
+ [/cs osmnear](cs_osmnear)
+# Options 
+ [Examples](Examples)	
+
+ [Features](Features)	
 
