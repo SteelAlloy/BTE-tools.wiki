@@ -8,7 +8,7 @@
  [Features](Features)	
 
 # Basic Commands	
- [/cs help](cs_help / cs_list old)
+ [/cs help](cs_help)
 
  [/cs list](cs_list)
 
