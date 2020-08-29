@@ -1,4 +1,4 @@
-1. Download the Rhino Javacsript interpreter for Java, which you can get from [here](https://github.com/oganexon/BTE-tools#built-with). Extract the zip file, go to `/lib/` and move `rhino-1.7.12.jar` (or newer) to `Build The Earth/mods` folder.
+1. Download the Rhino Javacsript interpreter for Java, which you can get from [here](https://github.com/oganexon/BTE-tools#built-with). Extract the zip file, go to `/lib/` and move `rhino-1.7.12.jar` (or newer) to your `Build The Earth/mods` folder.
 
 _Mods folder should be in one of the following directories:_ (depends what launcher you are using)  
 
