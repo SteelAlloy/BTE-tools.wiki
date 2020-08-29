@@ -15,4 +15,4 @@ Mac
 
 
 
-3. (Recommended) Change the value of scripting-timeout to 30000 or higher in `/config/worldedit`. (3000 ms by default)
+3. (Recommended) Change the value of `scripting-timeout` to 30000 or higher by editing `/config/worldedit/worldedit.properties` with text editor. (3000 ms by default)
