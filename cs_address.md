@@ -4,7 +4,7 @@
 /cs address
 ```
 
-![](images/address.png)
+![](https://github.com/oganexon/BTE-tools/blob/master/images/address.png)
 
 Get the closest address, for example:
 ```
