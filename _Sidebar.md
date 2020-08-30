@@ -10,8 +10,6 @@
 # Basic Commands	
  [/cs help](cs_help)
 
- [/cs list](cs_list)
-
  [/cs tpll](cs_tpll)
 
  [/cs address](cs_address)
