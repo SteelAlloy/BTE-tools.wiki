@@ -4,11 +4,8 @@
  [Installation](Installation)
 
 # Command Options 
- [Explanation](Explanation)
-	
- [Examples options](Examples_options)
 
- [Features options](Features_options)	
+ [Explanation](Explanation)
 
 # Basic Commands	
  [`/cs help`](cs_help)
