@@ -1,6 +1,6 @@
 # What Are The BTE-tools?
 
-Its a set of awesome tools and scripts to enhance your experience on the Build The Earth project!
+BTE Tools are set of awesome tools and scripts to enhance your experience on the Build The Earth project!
 - [link to Build The Earth Project](https://buildtheearth.net/)
 
 # About The BTE-tools
