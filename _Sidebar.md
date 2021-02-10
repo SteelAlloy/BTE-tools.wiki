@@ -3,9 +3,7 @@
 
  [Installation](Installation)
 
-# Command Options 
-
- [Explanation](Explanation)
+ [**Command Options**](Explanation)
 
 # Basic Commands	
  [`/cs help`](cs_help)
