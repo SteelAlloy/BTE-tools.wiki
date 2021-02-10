@@ -1,1 +1,1 @@
-For suggestions on how to improve BTE-Tools Wiki please contact **Agrro#7602** trough discord, or create issue on github.
+For suggestions on how to improve BTE-Tools Wiki please contact **Agrro#7602** on discord, or create issue on github.
