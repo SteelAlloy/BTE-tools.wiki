@@ -3,6 +3,13 @@
 
  [Installation](Installation)
 
+# Command Options 
+ [Explanation](Explanation)
+	
+ [Examples options](Examples_options)
+
+ [Features options](Features_options)	
+
 # Basic Commands	
  [`/cs help`](cs_help)
 
@@ -26,10 +33,4 @@
  [`/cs osm`](cs_osm)
 
  [`/cs osmnear`](cs_osmnear)
-# Options 
- [Explanation](Explanation)
-	
- [Examples options](Examples_options)
-
- [Features options](Features_options)	
 
