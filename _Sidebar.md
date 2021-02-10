@@ -18,7 +18,7 @@
 
  [`/cs hedgesnear`](cs_hedgesnear)
 
- [`/cs gis_country`](cs_gis_country)
+ [`/cs gis`](cs_gis_country)
 
 # Advanced Commands
  [`/cs draw`](cs_draw)
