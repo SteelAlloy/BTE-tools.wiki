@@ -3,10 +3,6 @@
 
  [Installation](Installation)
 
- [Examples](Examples)	
-
- [Features](Features)	
-
 # Basic Commands	
  [/cs help](cs_help)
 
