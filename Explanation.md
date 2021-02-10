@@ -18,7 +18,11 @@
 
 `allowedBlocks` option to:
 
+## How to use
+To put it together, you first take command you want to use, e.g. ``/cs rails`` then you add supported options that are divided by commas `'`. 
 
+For example: 
+`/cs rails` `"block": "iron_block"`,`"offset": 0`,`"height": 1`,`"onGround": true,``"restrict": false`
 
 ## Default allowed & ignored allowedBlocks
 
