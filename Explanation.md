@@ -25,7 +25,7 @@ For example:
 
 `/cs rails` `"block": "iron_block"`,`"offset": 0`,`"height": 1`,`"onGround": true,``"restrict": true`
 
-This example will draw rails, with iron block, with offset from ground 0, with block height of 1, and draw restriction to worldedit selection.
+This example will draw rails using iron blocks, with 0 offset from ground, with a block height of 1, and draw restriction to worldedit selection.
 
 ## Default allowed & ignored allowedBlocks
 
