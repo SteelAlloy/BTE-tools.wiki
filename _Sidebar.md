@@ -1,5 +1,5 @@
 # BTE-tools
-### [Introduction](Introduction)
+### [Introduction](Home)
 
  [Installation](Installation)
 
