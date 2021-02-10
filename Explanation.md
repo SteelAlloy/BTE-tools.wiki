@@ -14,15 +14,18 @@
 
 `"ignoreVegetation:"` option to ignore vegetation.
 
-`"ignoredBlocks":` option to:
+`"ignoredBlocks":` `["explained below"]`
 
-`allowedBlocks` option to:
+`allowedBlocks` `["explained below"]`
 
 ## How to use
 To put it together, you first take command you want to use, e.g. ``/cs rails`` then you add supported options that are divided by commas `'`. 
 
 For example: 
-`/cs rails` `"block": "iron_block"`,`"offset": 0`,`"height": 1`,`"onGround": true,``"restrict": false`
+
+`/cs rails` `"block": "iron_block"`,`"offset": 0`,`"height": 1`,`"onGround": true,``"restrict": true`
+
+This example will draw rails, with iron block, with offset from ground 0, with block height of 1, and draw restriction to worldedit selection.
 
 ## Default allowed & ignored allowedBlocks
 
