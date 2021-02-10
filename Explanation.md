@@ -1,4 +1,4 @@
-## Options
+## Options Explanation
 
 `"block":` `"block_id"` - block you want to your object be drawn with. You can use letters(strings) or numbers(numerical id).
 
@@ -18,7 +18,7 @@
 
 `allowedBlocks` `["explained below"]`
 
-## How to use
+## Usage
 To put it together, you first take command you want to use, e.g. ``/cs rails`` then you add supported options that are divided by commas `'`. 
 
 For example: 
