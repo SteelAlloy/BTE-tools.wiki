@@ -1,16 +1,20 @@
 ## Options
 
-`height` option to set wall height.
+`"block":` `"block_id"` - block you want to your object be drawn with. You can use letters(strings) or numbers(numerical id).
 
-`onGround` option to draw on the ground or not.
+`"restrict":` `true`/`false` - restrict all drawing to your worldedit selection.
 
-`offset` option to set ground offset.
+`"height":` `1` sets wall height.
 
-`ignoreBuildings` option to ignore existing buildings.
+`"onGround":` `true`/`false` - if set true, it will draw on the ground, if set false it will use player height as height origin to draw from.
 
-`ignoreVegetation` option to ignore vegetation.
+`"offset":` option to set offset from the ground.
 
-`ignoredBlocks` option to:
+`"ignoreBuildings":` option to ignore existing buildings.
+
+`"ignoreVegetation:"` option to ignore vegetation.
+
+`"ignoredBlocks":` option to:
 
 `allowedBlocks` option to:
 
@@ -18,7 +22,9 @@
 
 ## Default allowed & ignored allowedBlocks
 
-The blocks ignored by default are used to not draw a path on the vegetation.
+`"ignoredBlocks":` `["see below"]`
+
+The blocks ignored by default are used to not draw a path on the vegetation. Use can use your own list to override this list.
 ```js
 [
   'air',
@@ -43,8 +49,11 @@ The blocks ignored by default are used to not draw a path on the vegetation.
   'double_plant'
 ]
 ```
+The blocks allowed by default are used to not draw a path on existing buildings. Use can use your own list to override this list.
 
-The blocks allowed by default are used to not draw a path on existing buildings.
+command:
+`"allowedBlocks":` `["see below"]`
+
 ```js
 [
   'air',
