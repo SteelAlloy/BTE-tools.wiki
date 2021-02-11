@@ -2,13 +2,13 @@
 
 `"block":` `"block_id"` - block you want to your object be drawn with. You can use letters (strings) or numbers (numerical id).
 
-`"restrict":` `true`/`false` - restrict all drawing to your worldedit selection.
+`"restrict":` `true`/`false` - restricts all drawing to your worldedit selection.
 
 `"height":` `1` sets wall height.
 
-`"onGround":` `true`/`false` - if set true, it will draw on the ground, if set false it will use player height as height origin to draw from.
+`"onGround":` `true`/`false` - if set true, it will draw objects on the ground, if set false it will use player height as height origin.
 
-`"offset":` option to set offset from the ground.
+`"offset":` sets distance in blocks from the ground.
 
 `"ignoreBuildings":` option to ignore existing buildings.
 
