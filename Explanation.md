@@ -1,6 +1,6 @@
 ## Options Explanation
 
-`"block":` `"block_id"` - block you want to your object be drawn with. You can use letters(strings) or numbers(numerical id).
+`"block":` `"block_id"` - block you want to your object be drawn with. You can use letters (strings) or numbers (numerical id).
 
 `"restrict":` `true`/`false` - restrict all drawing to your worldedit selection.
 
