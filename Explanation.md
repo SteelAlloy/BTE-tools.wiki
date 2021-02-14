@@ -23,7 +23,7 @@ To put it together, you first take command you want to use, e.g. ``/cs rails`` t
 
 For example: 
 
-`/cs rails` `"block": "iron_block"`,`"offset": 0`,`"height": 1`,`"onGround": true,``"restrict": true`
+`/cs rails` `{``"block":"iron_block"`,`"offset":0`,`"height":1`,`"onGround":true`,`"restrict":true``}`
 
 This example will draw rails using iron blocks, with 0 offset from ground, with a block height of 1, and restricts generation to worldedit selection.
 
